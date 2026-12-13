@@ -1,3 +1,12 @@
 .parent  {
- color: purple;
+ color: black;
+}
+.note {
+  color: blue;
+}
+#hint {
+  color: green;
+}
+.parent p span {
+  color: purple;
 }
