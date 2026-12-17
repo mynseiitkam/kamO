@@ -8,10 +8,12 @@
 </head>
 <body>
     <header>
-        <caption>Расписание на неделю</caption>
+        <h1>Расписание на неделю</h1>
     </header>
+
     <table border="3">
-        
+        <caption>Расписание занятий</caption>
+        <thead>
         <tr>
             <th scope="col">День недели</th>
             <th scope="col">Время</th>
@@ -19,20 +21,65 @@
             <th scope="col">Преподаватель</th>
             
         </tr>
+        </thead>
         <tbody>
             <tr>
-                <td>Понедельник</td>
+                <th scope="row">Понедельник</th>
                 <td>09:00 - 10:30</td>
                 <td>Математика</td>
                 <td>Иванов И.И.</td>
             </tr>
             <tr>
-                <td>Вторник</td>
+                <th scope="row">Вторник</th>
                 <td>11:00 - 12:30</td>
                 <td>Физика</td>
                 <td>Петров П.П.</td>
             </tr>
+            <tr>
+                <th scope="row">Среда</th>
+                <td>13:00 - 14:30</td>
+                <td>Химия</td>
+                <td>Сидоров С.С.</td>
+            </tr>
+            <tr>
+                <th scope="row">Четверг</th>
+                <td>15:00 - 16:30</td>
+                <td>Биология</td>
+                <td>Кузнецова К.К.</td>
+            </tr>
+            <tr>
+                <th scope="row">Пятница</th>
+                <td>09:00 - 10:30</td>
+                <td>История</td>
+                <td>Волкова В.В.</td>
+            </tr>
+            <tr>
+                <th scope="row">Суббота</th>
+                <td>11:00 - 12:30</td>
+                <td>География</td>
+                <td>Смирнов С.С.</td>
+            </tr>   
+            <tr>
+                <th scope="row">Воскресенье</th>
+                <td>Выходной</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>   
         </tbody>
     </table>
+    <h2>Форма заявки</h2>
+    <form>
+        <label for="name">Имя:</label>
+        <input type="text" id="name" name="name" required><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+        <label for="course">Предмет:</label>
+        <input type="text" id="course" name="course" required><br><br>
+        <input type="submit" value="Отправить">     
+        <label for="message">Сообщение:</label>
+        <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
+        <br><br>
+        <button type="submit" value="Отправить">/button> 
+    </form>
 </body>
-</html>
+</html> 
