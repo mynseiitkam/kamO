@@ -1,4 +1,4 @@
-.parent  {
+p {
  color: black;
 }
 .note {
@@ -7,6 +7,6 @@
 #hint {
   color: green;
 }
-.parent p span {
-  color: purple;
+.parent {
+  font-family: Arial, sans-serif;
 }
