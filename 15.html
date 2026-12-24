@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Green Style — современная одежда и аксессуары для повседневной жизни.">
+    <meta name="theme-color" content="#e5efdf">
+    <title>Green Style — магазин одежды</title>
+    <link rel="stylesheet" href="15.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Перейти к товарам</a>
+
+    <header class="header">
+        <a href="#home" class="logo">Green Style</a>
+        <nav aria-label="Главная навигация">
+            <a href="#about">О магазине</a>
+            <a href="#catalog">Каталог</a>
+            <a href="#request">Заявка</a>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="hero" id="home">
+            <div>
+                <h1>Найди свой стиль вместе с Green Style</h1>
+                <p>Современная одежда, комфорт и индивидуальность в каждом образе.</p>
+                <a class="button" href="#catalog">Смотреть каталог</a>
+            </div>
+            <img src="images/store.svg" alt="Иллюстрация одежды Green Style">
+        </section>
+
+        <section class="about" id="about">
+            <h2>О нашем магазине</h2>
+            <p>Green Style — пространство современной моды. Мы собрали одежду и аксессуары, которые помогают создавать красивые и удобные образы на каждый день.</p>
+            <div class="benefits">
+                <article>
+                    <h3>Современный стиль</h3>
+                    <p>Актуальные модели для разных образов.</p>
+                </article>
+                <article>
+                    <h3>Комфорт</h3>
+                    <p>Одежда для повседневной жизни.</p>
+                </article>
+                <article>
+                    <h3>Разнообразие</h3>
+                    <p>Вещи и аксессуары на любой вкус.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="catalog" id="catalog">
+            <h2>Наш каталог</h2>
+            <p class="note">Категории для ознакомления. Фильтрация пока не работает.</p>
+            <div class="filters" aria-label="Декоративные категории">
+                <span class="filter active">Все товары</span>
+                <span class="filter">Платья</span>
+                <span class="filter">Верхняя одежда</span>
+                <span class="filter">Аксессуары</span>
+            </div>
+
+            <div class="products">
+                <article class="product">
+                    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=500" alt="Женское платье">
+                    <h3>Летнее платье</h3>
+                    <p>Лёгкое платье на каждый день.</p>
+                    <span>12 000 ₸</span>
+                </article>
+                <article class="product">
+                    <img src="https://images.unsplash.com/photo-1548624149-f4b5a8fe5b7d?w=500" alt="Женская куртка">
+                    <h3>Стильная куртка</h3>
+                    <p>Удобная модель для прогулок.</p>
+                    <span>25 000 ₸</span>
+                </article>
+                <article class="product">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Красные кроссовки">
+                    <h3>Кроссовки</h3>
+                    <p>Комфорт на каждый день.</p>
+                    <span>18 000 ₸</span>
+                </article>
+                <article class="product">
+                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500" alt="Женская сумка">
+                    <h3>Кожаная сумка</h3>
+                    <p>Минимализм и практичность.</p>
+                    <span>20 000 ₸</span>
+                </article>
+                <article class="product">
+                    <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500" alt="Кожаная куртка">
+                    <h3>Кожаная куртка</h3>
+                    <p>Универсальная классика.</p>
+                    <span>32 000 ₸</span>
+                </article>
+                <article class="product">
+                    <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=500" alt="Женские брюки">
+                    <h3>Классические брюки</h3>
+                    <p>Для повседневных образов.</p>
+                    <span>15 000 ₸</span>
+                </article>
+                <article class="product">
+                    <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=500" alt="Женский повседневный образ">
+                    <h3>Повседневный образ</h3>
+                    <p>Стиль и удобство вместе.</p>
+                    <span>22 000 ₸</span>
+                </article>
+                <article class="product">
+                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500" alt="Элегантная сумка">
+                    <h3>Элегантная сумка</h3>
+                    <p>Аксессуар для особого случая.</p>
+                    <span>19 000 ₸</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="request" id="request">
+            <h2>Оставить заявку</h2>
+            <p>Хотите узнать больше о товаре? Оставьте свои контакты.</p>
+            <form action="#" method="get">
+                <label for="name">Ваше имя</label>
+                <input id="name" name="name" type="text" required minlength="2" placeholder="Введите имя">
+
+                <label for="email">Электронная почта</label>
+                <input id="email" name="email" type="email" required placeholder="example@mail.com">
+
+                <label for="message">Комментарий</label>
+                <textarea id="message" name="message" rows="3" placeholder="Какой товар вас интересует?"></textarea>
+
+                <button type="submit">Отправить заявку</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <p>Green Style ©️ 2026</p>
+        <p>Мода, комфорт и индивидуальность.</p>
+        <a href="#home">Вернуться наверх</a>
+    </footer>
+</body>
+</html>
