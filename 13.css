@@ -1,0 +1,181 @@
+/* Общие настройки */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Шапка сайта */
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Навигация */
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: black;
+}
+
+/* Каталог */
+
+.catalog {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Карточки */
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    position: relative;
+}
+
+/* Бейдж */
+
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: green;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* Изображения */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Адаптация для телефона */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .catalog {
+        grid-template-columns: 1fr;
+    }
+
+    .navigation {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* Адаптация для планшета */
+
+@media (min-width: 481px) and (max-width: 900px) {
+
+    .catalog {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navigation {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+}
+
+/* Защита от горизонтальной прокрутки */
+
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+/* Контейнер */
+
+.actions {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* Обычная кнопка */
+
+.main-button {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+/* Наведение мышки */
+
+.main-button:hover {
+    background-color: #2e7d32;
+    transform: scale(1.05);
+}
+
+/* Фокус клавиатуры */
+
+.main-button:focus-visible {
+    outline: 3px solid orange;
+    outline-offset: 4px;
+}
+
+/* Отключённая кнопка */
+
+.disabled-button:disabled {
+    background-color: #ccc;
+    color: #666;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* Анимация текста */
+
+.info {
+    animation: appear 2s ease-in-out;
+}
+
+/* Создаём анимацию */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+    padding: 16px;
+}
+.item {
+    background-color: lightgreen;
+    padding: 10px;
+    border-radius: 8px;
+}
