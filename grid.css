@@ -1,0 +1,41 @@
+/*Общие настройки*/
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+    background-color: #f4f4f4;
+}
+/*Заголовок */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+/*Сетка*/
+.catalog {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+/*Карточка товара*/
+.card {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    position: relative;
+}
+/*Категория*/
+.category {
+    font-size: 14px;
+    color: #888;
+}
+/*Бейдж*/
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #ff6b6b;
+    color: #fff;
+    padding: 5px 10px;      
+    border-radius: 5px;
+    font-size: 12px;
+}
